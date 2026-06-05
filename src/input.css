@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Poppins:wght@400;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+  --font-almarai: "Almarai", sans-serif;
+
+  --color-eidmubarak: oklch(96.2% 0.044 156.743); /* green-100 */
+
+  --color-christmas1: oklch(50.5% 0.213 27.518); /* red-700 */
+  --color-christmas2: #047857; /* emerald-700 */
+  --color-christmas3: #fbbf24; /* amber-400 */
+  --color-christmas4: #020617; /* slate-950 */
+  --color-christmas5: #ffffff; /* white */
+}
